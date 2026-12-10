@@ -1,0 +1,31 @@
+{
+  "run_name": "nightly-2026-12-10",
+  "label": "Nightly 2026-12-10 (5\u00d75)",
+  "kind": "preview",
+  "started_at": "2026-12-10T07:33:31+00:00",
+  "updated_at": "2026-12-10T07:37:01+00:00",
+  "entrants": 7,
+  "games": 84,
+  "format": "1 group (round-robin, 2 games per pair), then the top 7 of each group play a final round-robin of 7 (2 games per pair, points start again at 0)",
+  "champion": "Agent-YBZE",
+  "built_at": "2026-12-10T07:37:01+00:00",
+  "board_size": 5,
+  "places": {
+    "f2fee682cf230c34": 1,
+    "183e4ec03e90f408": 2,
+    "68af0165eafd2271": 3,
+    "5885e88580b35026": 4,
+    "c9377ec73e3db1f9": 5,
+    "2ef016cfc5e21cf6": 6,
+    "4cba7949c7171575": 7
+  },
+  "names": {
+    "2ef016cfc5e21cf6": "Agent-5VR1",
+    "4cba7949c7171575": "Potential_Man",
+    "f2fee682cf230c34": "Agent-YBZE",
+    "c9377ec73e3db1f9": "The Shish Kebab",
+    "183e4ec03e90f408": "go-agent-alley",
+    "68af0165eafd2271": "ZAgent",
+    "5885e88580b35026": "LearnedMCTS-5x5"
+  }
+}
